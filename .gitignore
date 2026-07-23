@@ -1,0 +1,14 @@
+target/
+*.class
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Screenshots/local run artifacts
+*.log
